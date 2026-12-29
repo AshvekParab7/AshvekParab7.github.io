@@ -48,7 +48,7 @@ function App(){
   <section className="py-14 md:py-20">
    <p className="inline-flex items-center gap-2 text-sm text-zinc-300 rounded-full border border-white/10 px-3 py-1"><span className="w-2 h-2 rounded-full bg-orange-500 animate-pulse"/>Open for Engineering Internships</p>
    <h1 className="mt-5 text-5xl md:text-7xl font-extrabold tracking-tighter">Ashvek Parab</h1>
-   <p className="mt-4 max-w-2xl text-xl md:text-2xl text-zinc-300">Building production AI systems, full-stack products, and autonomous IoT hardware.</p>
+   <p className="mt-4 max-w-2xl text-xl md:text-2xl text-zinc-300">Learning by building.</p>
    <p className="mt-3 text-zinc-500">Computer Engineering (9.8+ CGPA), Morjim, Goa, India</p>
    <div className="mt-7 flex flex-wrap gap-3">
     <button onClick={toStudio} className={pri}><Play size={15}/>Launch Demo Studio</button>
