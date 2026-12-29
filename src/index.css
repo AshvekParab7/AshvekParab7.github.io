@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{background:#09090B radial-gradient(60rem 30rem at 50% -5rem,rgba(249,115,22,.11),transparent) no-repeat;color:#fafafa}
+.wrap{max-width:72rem;margin:auto;padding-left:1.25rem;padding-right:1.25rem}
+.grid-bg{background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:32px 32px}
+:focus-visible{outline:2px solid #F97316;outline-offset:2px}
+.fade{animation:fade .2s ease-out}@keyframes fade{from{opacity:0;transform:translateY(6px)}}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
