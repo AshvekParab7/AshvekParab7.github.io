@@ -39,7 +39,7 @@ function App(){
  return <React.Fragment>
  <header className="sticky top-0 z-20 border-b border-white/10 bg-[#09090B]/80 backdrop-blur-md">
   <div className="wrap flex flex-wrap items-center justify-between py-3 gap-y-2">
-   <b className="tracking-tight">ASHVEK<span className="text-orange-500">.</span></b>
+   <b className="tracking-tight">ASHVEK<span className="text-orange-500"></span></b>
    <nav className="order-3 md:order-none w-full md:w-auto flex gap-5 overflow-x-auto text-sm text-zinc-400">{nav.map(([i,t])=><button key={i} onClick={()=>jump(i)} className="whitespace-nowrap hover:text-white">{t}</button>)}</nav>
    <div className="flex items-center gap-1">{socials}{resume(pri,"Resume PDF")}</div>
   </div>
