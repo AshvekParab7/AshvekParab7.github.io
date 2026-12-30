@@ -1,7 +1,129 @@
-@tailwind base;@tailwind components;@tailwind utilities;
-:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{background:#09090B radial-gradient(60rem 30rem at 50% -5rem,rgba(249,115,22,.11),transparent) no-repeat;color:#fafafa}
-.wrap{max-width:72rem;margin:auto;padding-left:1.25rem;padding-right:1.25rem}
-.grid-bg{background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:32px 32px}
-:focus-visible{outline:2px solid #F97316;outline-offset:2px}
-.fade{animation:fade .2s ease-out}@keyframes fade{from{opacity:0;transform:translateY(6px)}}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --canvas: #0F1117;
+  --deep: #0B0D12;
+  --card: #171B24;
+  --inset: #1E2430;
+  --stroke: #323A4B;
+  --nav-border: #2A303E;
+  --accent: #FF6B2C;
+  --secondary: #6FA8DC;
+  --text-primary: #EDEBE6;
+  --text-muted: #9AA3B2;
+  --shadow: #050608;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--canvas);
+  color: var(--text-primary);
+}
+
+body {
+  margin: 0;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background-color: var(--canvas);
+  background-image: radial-gradient(rgba(237, 235, 230, 0.07) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+.wrap {
+  max-width: 74rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+/* Deep black-slate dot grid inside the Demo Studio media viewport */
+.studio-stage-grid {
+  background-color: #0B0D12;
+  background-image: radial-gradient(rgba(237, 235, 230, 0.08) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+/* Tactile press micro-interactions (120ms, zero blur hard shadows) */
+.neo-press {
+  transition: transform 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+              box-shadow 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+              background-color 120ms ease,
+              border-color 120ms ease;
+}
+
+.neo-press-sm {
+  box-shadow: 4px 4px 0px #050608;
+}
+
+.neo-press-sm:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #050608;
+}
+
+.neo-press-sm:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px #050608;
+}
+
+.neo-press-primary {
+  box-shadow: 4px 4px 0px #050608;
+}
+
+.neo-press-primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #050608;
+}
+
+.neo-press-primary:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px #050608;
+}
+
+:focus-visible {
+  outline: 2px solid #FF6B2C;
+  outline-offset: 2px;
+}
+
+.fade {
+  animation: fade 0.18s ease-out;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Clean horizontal scrollbar styling for mobile project strip */
+.neo-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.neo-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.neo-scroll::-webkit-scrollbar-thumb {
+  background: #323A4B;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -18,7 +18,7 @@ P("echo","ECHO","Lunar analog matching",["AI / ML","Full-Stack"],"NASA Global No
  overview:"ECHO finds places on Earth that resemble the Moon’s South Pole for Artemis IV testing. It also checks permit compliance before a team heads out.",
  highlights:["6-stage spaceflight decision platform","ML matching engine for lunar-to-Earth test sites (R² = 95.1%)","Interactive 3D lunar and rover digital twins","Gemini AI permit compliance auditing"],
  stack:["React","Three.js / WebGL","Python","ML","Gemini API"],flow:["Lunar conditions","ML matching","3D twins","Permit audit"]}),
-P("sheshank","Sheshank Transport Business","Live vehicle catalog",["Full-Stack"],"In production",{videoUrl:"",posterUrl:"",liveUrl:"",githubUrl:"",
+P("sheshank","Sheshank Transport Business","Client catalog & admin",["Full-Stack"],"In production",{videoUrl:"",posterUrl:"",liveUrl:"",githubUrl:"",
  overview:"A vehicle catalog and customer inquiry platform for a transport business. An admin portal replaced manual catalog updates.",
  highlights:["Built and deployed the production catalog and inquiry flow","Secure admin portal for real-time inventory management","Freelance client work, hosted on Vercel"],
  stack:["React","Tailwind CSS","Supabase","Vercel"],flow:["Customer","React catalog","Supabase","Admin portal"]}),
